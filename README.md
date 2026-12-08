@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Olá. me chamo Gabriela Rickes👋! Futura desenvolvedora back-end Java!</h2>
+<h2 data-importer="text" align="left">Olá, me chamo Gabriela Rickes👋! Futura desenvolvedora back-end Java!</h2>
 
 ###
 
